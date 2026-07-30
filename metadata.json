@@ -1,0 +1,6 @@
+{
+  "name": "Gestão de Redes Sociais Portugal",
+  "description": "Plataforma profissional da Gestão de Redes Sociais PT - Especialistas em marketing digital, gestão de conteúdos, tráfego pago, análise de métricas e consultoria com Agente AI interativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
